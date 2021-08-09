@@ -44,7 +44,7 @@ client.login(process.env.CLIENT_TOKEN);
 ```
 
 ## Starting the bot
-Go to the console tab in the project and type
+To install the dependencies go to the console tab in the project and type
 ```
 npm i
 ```
