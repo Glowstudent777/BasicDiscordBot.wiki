@@ -1,0 +1,52 @@
+# The Token
+
+## If you do not have the .env file
+Create a file called ".env" and type
+```
+CLIENT_TOKEN=
+```
+Paste your bot token after `CLIENT_TOKEN=`
+
+## If you do have the .env file
+Open the .env file and paste your bot token after `CLIENT_TOKEN=`
+
+# Settings
+Open config.json in a text editor
+
+## Prefix
+The default prefix is '!'
+To change the prefix replace '!' with whatever prefix you want
+
+## Whitelist
+To allow someone to use whitelisted commands
+Copy the users discord id and paste it in the whitelisted section
+
+To add multiple whitelisted IDs separate them with commas
+
+One User ID
+```
+"whitelist": ["OneID"]
+```
+
+Two User IDs
+```
+"whitelist": ["OneID", "AnotherID"]
+```
+And so on for as many users as you need
+
+
+## Activity
+Open config.json
+
+To change `PLAYING, COMPETING, WATCHING, LISTENING, STREAMING`
+```
+"ActivityType": "WATCHING",
+```
+Change WATCHING to one of the above options
+
+# Changing the Activity
+To change what the bot is `PLAYING, COMPETING, WATCHING, LISTENING, STREAMING`
+```
+"Activity": "Glowstudent",
+```
+Change 'Glowstudent' to what you want your bot to be doing
