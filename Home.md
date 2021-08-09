@@ -5,4 +5,4 @@
 ### [Configuring The Bot](https://github.com/Glowstudent777/BasicDiscordBot/wiki/Configuring-the-bot)
 ### [Hosting The Bot](https://github.com/Glowstudent777/BasicDiscordBot/wiki/Hosting-the-Bot)
 
-# [Hosting on Repl.it](https://github.com/Glowstudent777/BasicDiscordBot/wiki/Hosting-the-bot#hosting-on-replit)
+# [Hosting on Repl.it](https://github.com/Glowstudent777/BasicDiscordBot/wiki/Hosting-on-Repl.it)
