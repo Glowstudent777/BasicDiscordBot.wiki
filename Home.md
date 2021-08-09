@@ -1,4 +1,4 @@
-# Welcome to the BasicDiscordBot wiki!
+# Welcome to the wiki!
 
 ## [Install Requirements](https://github.com/Glowstudent777/BasicDiscordBot/wiki/Install-Requirements)
 
