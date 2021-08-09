@@ -1,6 +1,69 @@
-# Hosting Locally
-Cd to the bot files using command prompt
-Run the command below to start the bot
+# Hosting on Repl.it
+
+## Create the server
+Create file called `server.js`
+
+Open `server.js` and type
+```js
+const express = require('express');
+const server = express();
+
+server.all('/', (req, res)=>{
+    res.send('Your bot is alive!')
+})
+function keepAlive(){
+    server.listen(3000, ()=>{console.log("Server is Ready!")});
+}
+module.exports = keepAlive;
+```
+
+## Adding the server to the bot
+Put this at the top of the `main.js`
+```js
+const keepAlive = require('./server');
+```
+
+Put `keepAlive();` on the line above
+
+```js
+client.login(process.env.CLIENT_TOKEN);
+```
+
+It should look like this at this bottom
+
+```js
+keepAlive();
+client.login(process.env.CLIENT_TOKEN);
+```
+
+## Starting the bot
+To install the dependencies go to the console tab in the project and type
+```
+npm i
+```
+
+After that has finished to start the bot type
 ```
 node main.js
 ```
+
+## Keeping the bot online
+The script above may fail so a good backup is to have a pinger like Uptimerobot
+
+Go to https://uptimerobot.com/ and setup an account
+
+After you have setup an account go to the dashboard and add a new monitor
+
+`Monitor Type` choose `HTTP(s)`
+
+`Friendly Name` is what you want to call the monitor
+
+`URL (or IP)` is the web address from the repl.it that says `Your bot is alive!`
+
+`Monitoring Interval` is good at 5 min but can go up to 30 min
+
+After that just select `Create Monitor` and choose if you want to be notified when it goes down
+
+<div align=left>
+<img src="https://i.ibb.co/rv785Q9/Dashboard-Uptime-Robot-Firefox-Developer-Edition-8-9-2021-11-14-00-AM.png" alt="Dashboard-Uptime-Robot-Firefox-Developer-Edition-8-9-2021-11-14-00-AM" border="0">
+</div>
