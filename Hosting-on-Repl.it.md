@@ -1,5 +1,3 @@
-# Hosting on Repl.it
-
 ## Create the server
 Create file called `server.js`
 
