@@ -44,3 +44,12 @@ client.login(process.env.CLIENT_TOKEN);
 ```
 
 ## Starting the bot
+Go to the console tab in the project and type
+```
+npm i
+```
+
+After that has finished to start the bot type
+```
+node main.js
+```
