@@ -70,3 +70,7 @@ After you have setup an account go to the dashboard and add a new monitor
 `Monitoring Interval` is good at 5 min but can go up to 30 min
 
 After that just select `Create Monitor` and choose if you want to be notified when it goes down
+
+<div align=center>
+<img src="https://i.ibb.co/rv785Q9/Dashboard-Uptime-Robot-Firefox-Developer-Edition-8-9-2021-11-14-00-AM.png" alt="Dashboard-Uptime-Robot-Firefox-Developer-Edition-8-9-2021-11-14-00-AM" border="0">
+</div>
