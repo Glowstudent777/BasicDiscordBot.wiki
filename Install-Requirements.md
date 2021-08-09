@@ -1,4 +1,4 @@
-# Setup
+# Install Requirements
 
 - Download and extract the files
 
