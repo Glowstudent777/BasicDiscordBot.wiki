@@ -53,3 +53,20 @@ After that has finished to start the bot type
 ```
 node main.js
 ```
+
+## Keeping the bot online
+The script above may fail so a good backup is to have a pinger like Uptimerobot
+
+Go to https://uptimerobot.com/ and setup an account
+
+After you have setup an account go to the dashboard and add a new monitor
+
+For monitor type choose `HTTP(s)`
+
+`Friendly Name` is what you want to call the monitor
+
+`URL (or IP)` is the web address from the repl.it that says `Your bot is alive!`
+
+`Monitoring Interval` is good at 5 min but can go up to 30 min
+
+After that just select `Create Monitor` and choose if you want to be notified when it goes down
