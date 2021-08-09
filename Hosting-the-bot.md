@@ -23,3 +23,24 @@ function keepAlive(){
 }
 module.exports = keepAlive;
 ```
+
+## Adding the server to the bot
+Put this at the top of the `main.js`
+```js
+const keepAlive = require('./server');
+```
+
+Put `keepAlive();` on the line above
+
+```js
+client.login(process.env.CLIENT_TOKEN);
+```
+
+It should look like this at this bottom
+
+```js
+keepAlive();
+client.login(process.env.CLIENT_TOKEN);
+```
+
+## Starting the bot
