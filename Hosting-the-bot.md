@@ -61,7 +61,7 @@ Go to https://uptimerobot.com/ and setup an account
 
 After you have setup an account go to the dashboard and add a new monitor
 
-For monitor type choose `HTTP(s)`
+`Monitor Type` choose `HTTP(s)`
 
 `Friendly Name` is what you want to call the monitor
 
