@@ -1,3 +1,6 @@
+## Uploading the files
+Go to the project dashboard and drag the bot files into the left side of the screen where it says files
+
 ## Create the server
 Create file called `server.js`
 
