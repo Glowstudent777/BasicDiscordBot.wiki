@@ -44,7 +44,6 @@ To change `PLAYING, COMPETING, WATCHING, LISTENING, STREAMING`
 ```
 Change WATCHING to one of the above options
 
-# Changing the Activity
 To change what the bot is `PLAYING, COMPETING, WATCHING, LISTENING, STREAMING`
 ```
 "Activity": "Glowstudent",
