@@ -1,5 +1,8 @@
-## Uploading the files
+## Uploading the files from computer
 Go to the project dashboard and drag the bot files into the left side of the screen under where it says files
+
+## Uploading files from GitHub repository
+Under create select `Node.js` and select `Import from GitHub`. Put `https://github.com/Glowstudent777/BasicDiscordBot` as the repository url.
 
 ## Create the server
 Create file called `server.js`
