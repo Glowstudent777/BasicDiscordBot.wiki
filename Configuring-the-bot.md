@@ -1,25 +1,25 @@
 # Self hosting config
 
-# The Token
+## The Token
 
-## If you do not have the .env file
+### If you do not have the .env file
 Create a file called ".env" and type
 ```
 CLIENT_TOKEN=
 ```
 Paste your bot token after `CLIENT_TOKEN=`
 
-## If you do have the .env file
+### If you do have the .env file
 Open the .env file and paste your bot token after `CLIENT_TOKEN=`
 
-# Settings
+## Settings
 Open config.json in a text editor
 
-## Prefix
+### Prefix
 The default prefix is '!'
 To change the prefix replace '!' with whatever prefix you want
 
-## Whitelist
+### Whitelist
 To allow someone to use whitelisted commands
 Copy the users discord id and paste it in the whitelisted section
 
@@ -37,7 +37,7 @@ Two User IDs
 And so on for as many users as you need
 
 
-## Activity
+### Activity
 Open config.json
 
 To change `PLAYING, COMPETING, WATCHING, LISTENING, STREAMING`
