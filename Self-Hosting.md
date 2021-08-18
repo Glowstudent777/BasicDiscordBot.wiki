@@ -1,4 +1,4 @@
-# Self Hosting / Hosting Locally
+# Self Hosting
 
 ## Getting started
 
