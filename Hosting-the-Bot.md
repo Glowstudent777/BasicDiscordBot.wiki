@@ -1,6 +1,6 @@
 # Self Hosting / Hosting Locally
 
-## Getting Started
+## Getting started
 
 ### Install Requirements
 
@@ -13,6 +13,7 @@
 npm i
 ```
 
+## Starting the bot
 Run the command below to start the bot
 ```
 node main.js
