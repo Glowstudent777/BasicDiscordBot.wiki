@@ -75,3 +75,8 @@ After that just select `Create Monitor` and choose if you want to be notified wh
 <div align=left>
 <img src="https://i.ibb.co/rv785Q9/Dashboard-Uptime-Robot-Firefox-Developer-Edition-8-9-2021-11-14-00-AM.png" alt="Dashboard-Uptime-Robot-Firefox-Developer-Edition-8-9-2021-11-14-00-AM" border="0">
 </div>
+
+### Pinglik
+Join the Pinglik discord here: https://discord.gg/FpaqZE77UC
+
+After joining the Discord go to https://uptimer.pinglik.eu/
