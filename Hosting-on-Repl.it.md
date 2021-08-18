@@ -54,7 +54,7 @@ node main.js
 ## Pinging the bot
 
 you can ping the bot with one of or both of the below options
-- <a href="https://github.com/Glowstudent777/BasicDiscordBot/wiki/Hosting-on-Repl.it/uptimer-robot">Uptimer Robot</a>
+- <a href="https://github.com/Glowstudent777/BasicDiscordBot/wiki/Hosting-on-Repl.it#uptimer-robot">Uptimer Robot</a>
 - Pinglik
 
 ### Uptimer Robot
