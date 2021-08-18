@@ -1,4 +1,4 @@
-# Hosting Locally
+# Self Hosting / Hosting Locally
 Cd to the bot files using command prompt
 Run the command below to start the bot
 ```
