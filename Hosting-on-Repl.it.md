@@ -79,4 +79,12 @@ After that just select `Create Monitor` and choose if you want to be notified wh
 ### Pinglik
 Join the Pinglik discord here: https://discord.gg/FpaqZE77UC
 
-After joining the Discord go to https://uptimer.pinglik.eu/
+After joining the Discord go to https://uptimer.pinglik.eu/ and login with Discord
+Go to the dashboard here after logging in: https://uptimer.pinglik.eu/@me
+Grab the web address from the repl.it, it is above the browser window that says `Your bot is alive!`
+
+- Select `Add monitor`
+- `Monitor Name` can be whatever you want to call the monitor
+- `Monitor Link` is the link you copied from repl.it
+- `Ping Interval` can be anywhere from 30 seconds to 5 minutes
+- Select submit to finish adding the monitor
