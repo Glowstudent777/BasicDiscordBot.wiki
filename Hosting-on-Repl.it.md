@@ -4,6 +4,13 @@ Go to the project dashboard and drag the bot files into the left side of the scr
 ## Uploading files from GitHub repository
 Under create select `Node.js` and select `Import from GitHub`. Put `https://github.com/Glowstudent777/BasicDiscordBot` as the repository url and it should automatically import the files.
 
+## The token
+In repl.it select the lock icon
+
+To add the bots token in the `key` section put `CLIENT_TOKEN`
+
+Under `value` paste the bots token and select `Add new secret`
+
 ## Create the server
 Create file called `server.js`
 
