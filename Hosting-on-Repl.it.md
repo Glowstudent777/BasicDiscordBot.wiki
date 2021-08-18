@@ -80,7 +80,9 @@ After that just select `Create Monitor` and choose if you want to be notified wh
 Join the Pinglik discord here: https://discord.gg/FpaqZE77UC
 
 After joining the Discord go to https://uptimer.pinglik.eu/ and login with Discord
+
 Go to the dashboard here after logging in: https://uptimer.pinglik.eu/@me
+
 Grab the web address from the repl.it, it is above the browser window that says `Your bot is alive!`
 
 - Select `Add monitor`
