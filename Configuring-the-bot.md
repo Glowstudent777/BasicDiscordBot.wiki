@@ -1,3 +1,5 @@
+# Self hosting config
+
 # The Token
 
 ## If you do not have the .env file
@@ -49,3 +51,5 @@ To change what the bot is `PLAYING, COMPETING, WATCHING, LISTENING, STREAMING`
 "Activity": "Glowstudent",
 ```
 Change 'Glowstudent' to what you want your bot to be doing
+
+# Repl.it config
