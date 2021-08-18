@@ -51,9 +51,13 @@ After that has finished to start the bot type
 node main.js
 ```
 
-## Keeping the bot online
-The script above may fail so a good backup is to have a pinger like Uptimerobot
+## Pinging the bot
 
+you can ping the bot with one of or both of the below options
+- <a href="https://github.com/Glowstudent777/BasicDiscordBot/wiki/Hosting-on-Repl.it/uptimer-robot">Uptimer Robot</a>
+- Pinglik
+
+### Uptimer Robot
 Go to https://uptimerobot.com/ and setup an account
 
 After you have setup an account go to the dashboard and add a new monitor
