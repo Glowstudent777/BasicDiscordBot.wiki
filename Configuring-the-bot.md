@@ -36,6 +36,29 @@ Two User IDs
 ```
 And so on for as many users as you need
 
+### Blacklist word filter
+Open config.json
+
+Find this line in `config.json`:
+```
+	"blacklist": []
+```
+
+To add or remove a word replace `word` with what you want to filter
+```
+	"blacklist": ["word"]
+```
+
+To filter multiple add a comma between the words
+```
+	"blacklist": ["word1", "word2"]
+```
+
+To disable the word filter leave the brackets blank
+```
+	"blacklist": []
+```
+
 
 ### Activity
 Open config.json
