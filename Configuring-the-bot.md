@@ -59,6 +59,11 @@ To disable the word filter leave the brackets blank
 	"blacklist": []
 ```
 
+To edit the message sent when a message containing a blacklisted word is sent edit
+```
+	"blacklistMessage": "You cannot say that here!"
+```
+
 
 ### Activity
 Open config.json
