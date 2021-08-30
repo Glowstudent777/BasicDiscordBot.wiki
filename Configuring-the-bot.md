@@ -64,6 +64,11 @@ To edit the message sent when a message containing a blacklisted word is sent ed
 	"blacklistMessage": "You cannot say that here!"
 ```
 
+To disable the message just leave it blank
+```
+	"blacklistMessage": ""
+```
+
 
 ### Activity
 Open config.json
