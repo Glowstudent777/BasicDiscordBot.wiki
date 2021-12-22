@@ -1,6 +1,6 @@
 # Configuring
 
-## The Token
+## The Token (Self Host)
 
 ### If you do not have the .env file
 Create a file called ".env" and type
@@ -11,6 +11,16 @@ Paste your bot token after `CLIENT_TOKEN=`
 
 ### If you do have the .env file
 Open the .env file and paste your bot token after `CLIENT_TOKEN=`
+
+## The Token (Repl.it)
+
+### Secrets
+On the left side of the repl should be a lock. If you select the lock you will see a Secrets page. Set `key` to `CLIENT_TOKEN` like below
+```
+key=CLIENT_TOKEN
+value=
+```
+Paste your bot token in the `value` section.
 
 ## Settings
 Open config.json in a text editor
