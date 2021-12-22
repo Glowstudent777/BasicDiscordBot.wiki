@@ -36,27 +36,27 @@ Two User IDs
 ```
 And so on for as many users as you need
 
-### Blacklist word filter
+### Unverified Bot Filter
 Open config.json
 
 Find this line in `config.json`:
 ```
-	"blacklist": []
+	"antiBotActive": false,
 ```
 
-To add or remove a word replace `word` with what you want to filter
+To enable the filter replace `false` with `true`
 ```
-	"blacklist": ["word"]
-```
-
-To filter multiple add a comma between the words
-```
-	"blacklist": ["word1", "word2"]
+	"antiBotActive": true,
 ```
 
-To disable the word filter leave the brackets blank
+To allow someone to add unverified bots add their user id to the list
 ```
-	"blacklist": []
+	"allowedToAddBots": ["123456789012345678"],
+```
+
+To add more than one person just add a comma between the user ids
+```
+	"allowedToAddBots": ["123456789012345678", "123456789012345678"],
 ```
 
 To edit the message sent when a message containing a blacklisted word is sent edit
@@ -64,9 +64,14 @@ To edit the message sent when a message containing a blacklisted word is sent ed
 	"blacklistMessage": "You cannot say that here!"
 ```
 
-To disable the message just leave it blank
+To enable logs of who added or tried to add a bot to the server:
 ```
-	"blacklistMessage": ""
+	"logBotAdditionsToFile": true
+```
+
+To disable logs:
+```
+	"logBotAdditionsToFile": true
 ```
 
 
