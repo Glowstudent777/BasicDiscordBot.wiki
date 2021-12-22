@@ -59,24 +59,24 @@ npm init -y && npm i --save-dev node@16 && npm config set prefix=$(pwd)/node_mod
 ```
 
 Afterwards if you don't already create a file called `.replit` and put
-```
+```json
 run = "npm start"
 ```
 
 Then go to Package.json and find `scripts`
-```
+```json
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
 ```
 
 Add a comma to the end of the `test` and put
-```
+```json
     "start": "node ."
 ```
 
 The `scripts` should now look like
-```
+```json
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node ."
