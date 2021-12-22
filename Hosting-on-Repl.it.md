@@ -53,10 +53,37 @@ To install the dependencies go to the console tab in the project and type
 npm i
 ```
 
-After that has finished to start the bot type
+Install node.js v16 to the repl by executing this command in the `Shell`
 ```
-node main.js
+npm init -y && npm i --save-dev node@16 && npm config set prefix=$(pwd)/node_modules/node && export PATH=$(pwd)/node_modules/node/bin:$PATH
 ```
+
+Afterwards if you don't already create a file called `.replit` and put
+```
+run = "npm start"
+```
+
+Then go to Package.json and find `scripts`
+```
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+```
+
+Add a comma to the end of the `test` and put
+```
+    "start": "node ."
+```
+
+The `scripts` should now look like
+```
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node ."
+  },
+```
+
+Now just hit the run button and the bot should come online
 
 ## Pinging the bot
 
