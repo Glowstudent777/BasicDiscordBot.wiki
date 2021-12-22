@@ -59,7 +59,7 @@ npm init -y && npm i --save-dev node@16 && npm config set prefix=$(pwd)/node_mod
 ```
 
 Afterwards if you don't already create a file called `.replit` and put
-```json
+```env
 run = "npm start"
 ```
 
